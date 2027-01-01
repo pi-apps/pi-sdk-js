@@ -1,4 +1,4 @@
-# Pi Network JS SDK – Community Developer Guide
+README.md# Pi Network JS SDK – Community Developer Guide
 
 This package provides a fully-typed, modern ES module interface to the
 Pi Network protocol for browser or web-app integrations. It is
